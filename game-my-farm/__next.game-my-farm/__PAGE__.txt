@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[5940,["500","static/chunks/500-c99b8dfd3de17c86.js","580","static/chunks/580-5e7442b650deb028.js","535","static/chunks/535-68d6639349de4cf0.js","825","static/chunks/app/game-my-farm/page-9686f8dba677f700.js"],"ProjectGalleryView"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"title":"我的农场","subtitle":"My Farm","year":"2024","description":"休闲农场经营游戏 UI · 播种、收获、商店等核心界面设计。","poster":"/works/my-farm/poster.jpg","items":[{"src":"/works/my-farm/%E5%B9%B3%E9%9D%A2%E8%AE%BE%E8%AE%A1%E8%AE%BE%E8%AE%A1%E4%BD%9C%E5%93%81%E9%9B%8620266.jpg","type":"image","name":"平面设计设计作品集20266.jpg"},{"src":"/works/my-farm/%E5%B9%B3%E9%9D%A2%E8%AE%BE%E8%AE%A1%E8%AE%BE%E8%AE%A1%E4%BD%9C%E5%93%81%E9%9B%8620267.jpg","type":"image","name":"平面设计设计作品集20267.jpg"},{"src":"/works/my-farm/poster.jpg","type":"image","name":"poster.jpg"}],"layout":"lightbox"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"QDXCWxpqT073Y6d5z5SNc"}
+5:null

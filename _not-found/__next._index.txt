@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[9836,["177","static/chunks/app/layout-d874806121d4d2e8.js"],"GridBackdrop"]
+3:I[8946,["177","static/chunks/app/layout-d874806121d4d2e8.js"],"ThemeProvider"]
+4:I[7121,[],""]
+5:I[4581,[],""]
+:HL["/_next/static/css/330e47374cc0d795.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/330e47374cc0d795.css","precedence":"next"}]],["$","html",null,{"lang":"zh","suppressHydrationWarning":true,"className":"__variable_d8ebd1 __variable_4dc837 __variable_c512e9","children":["$","body",null,{"className":"antialiased","style":{"background":"var(--background-1)"},"children":[["$","$L2",null,{}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"QDXCWxpqT073Y6d5z5SNc"}
